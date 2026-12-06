@@ -119,4 +119,124 @@
             <div id="box-p360"><button onclick="chg('p360','Salted Pepper 360g',599,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
           <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (360g)</p><p class="text-[10px] t
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (360g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Fiery &amp; Tangy</p></div>
+            <div id="box-r360"><button onclick="chg('r360','Peri-Peri 360g',599,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. 650g -->
+      <div class="border border-neutral-800 bg-neutral-900 rounded-2xl overflow-hidden">
+        <div class="p-3 flex justify-between items-center bg-neutral-950 border-b border-neutral-800">
+          <div><span class="text-[10px] bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-bold">SAVE ₹400</span><h2 class="font-extrabold text-sm mt-1">650g — Gifting &amp; Bulk Pack</h2></div>
+          <div class="text-right"><span class="text-neutral-500 text-xs line-through block">MRP ₹1399</span><span class="text-amber-400 font-black text-lg">₹999</span></div>
+        </div>
+        <div class="grid grid-cols-2 gap-3 p-3 bg-neutral-950 text-center border-b border-neutral-800">
+          <div class="flex flex-col items-center"><img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-neutral-300 mt-1.5 font-semibold">🧂 Salted Pepper</span></div>
+          <div class="flex flex-col items-center"><img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-amber-400 mt-1.5 font-semibold">🌶️ Peri-Peri</span></div>
+        </div>
+        <div class="p-3 space-y-2">
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🧂 Salted Black Pepper (650g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Black Pepper</p></div>
+            <div id="box-p650"><button onclick="chg('p650','Salted Pepper 650g',999,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
+          </div>
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (650g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Fiery &amp; Tangy</p></div>
+            <div id="box-r650"><button onclick="chg('r650','Peri-Peri 650g',999,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl">
+      <h3 class="text-amber-400 font-bold text-sm uppercase border-b border-neutral-800 pb-2">🌱 Pure &amp; Healthy Work Snack</h3>
+      <div class="space-y-2 text-xs text-neutral-300">
+        <p>💪 <b class="text-white">Brain Power &amp; Focus:</b> Rich in healthy fats &amp; minerals to beat the 4 PM office slump.</p>
+        <p>🚫 <b class="text-white">Clean Snacking:</b> 100% natural. No palm oil, no artificial colors or preservatives.</p>
+        <p>🥛 <b class="text-white">Pure Desi Ghee:</b> Slow-roasted in pure ghee instead of processed seed oils.</p>
+      </div>
+      <div class="border-t border-neutral-800 pt-3">
+        <h4 class="text-amber-300 text-xs font-bold uppercase mb-2">💰 Lowest Market Price</h4>
+        <div class="bg-neutral-950 p-2.5 rounded-xl text-[11px] space-y-1.5">
+          <div class="flex justify-between text-neutral-400 line-through"><span>Mall Brands (100g)</span><span>₹300+</span></div>
+          <div class="flex justify-between text-neutral-400 line-through"><span>Supermarkets (100g)</span><span>₹270+</span></div>
+          <div class="flex justify-between text-amber-400 font-bold pt-1 border-t border-neutral-900"><span>Nuts &amp; Pepper</span><span>From ₹153/100g!</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- STICKY CART BAR -->
+  <div id="cartBar" class="hidden fixed bottom-0 inset-x-0 bg-neutral-900 border-t border-amber-500/50 p-3 z-40">
+    <div class="max-w-md mx-auto flex items-center justify-between">
+      <div><span id="cartCount" class="text-xs text-amber-300 font-bold block">0 Packets</span><span id="cartTotal" class="text-lg font-black">₹0</span></div>
+      <div class="flex gap-2">
+        <button onclick="clr()" class="px-3 py-2 rounded-xl bg-neutral-800 text-xs text-neutral-300">Clear</button>
+        <button onclick="pay()" class="px-5 py-2.5 rounded-xl bg-amber-500 text-black font-extrabold text-xs">Order &amp; Pay Now 👉</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- UPI MODAL -->
+  <div id="payModal" class="hidden fixed inset-0 bg-black/85 flex items-center justify-center p-4 z-50">
+    <div class="bg-neutral-900 border border-neutral-800 rounded-3xl p-5 w-full max-w-sm text-center">
+      <p class="text-xs text-neutral-400 uppercase">Order Summary</p>
+      <div id="itemList" class="text-xs text-neutral-200 mt-2 space-y-1 max-h-28 overflow-y-auto bg-neutral-950 p-2.5 rounded-xl text-left"></div>
+      <p id="modalTotal" class="text-2xl font-black text-amber-400 my-2"></p>
+      <div class="bg-white p-3 rounded-2xl inline-block my-1"><img id="qrImg" src="" class="w-44 h-44 mx-auto"></div>
+      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or tap below to pay via GPay or PhonePe</p>
+      <div class="space-y-2">
+        <a id="gpayBtn" href="#" class="block w-full py-3 bg-amber-500 text-black font-bold rounded-xl text-sm">Pay with Google Pay (GPay)</a>
+        <a id="ppeBtn" href="#" class="block w-full py-2.5 bg-purple-600 text-white font-bold rounded-xl text-xs">Pay with PhonePe</a>
+        <a id="upiBtn" href="#" class="block w-full py-2.5 bg-neutral-800 text-neutral-200 font-semibold rounded-xl text-xs">Pay with Any UPI App</a>
+      </div>
+      <button onclick="document.getElementById('payModal').classList.add('hidden')" class="w-full mt-3 py-2 text-neutral-400 text-xs">👈 Add / Change Packets</button>
+    </div>
+  </div>
+
+  <script>
+    const cart = {};
+    function chg(k, title, price, d) {
+      if (!cart[k]) cart[k] = { title, price, qty: 0 };
+      cart[k].qty += d;
+      const q = cart[k].qty;
+      if (q <= 0) delete cart[k];
+      const box = document.getElementById('box-' + k);
+      box.innerHTML = q <= 0
+        ? `<button onclick="chg('${k}','${title}',${price},1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button>`
+        : `<div class="inline-flex items-center bg-amber-500 text-black font-black rounded-lg text-xs"><button onclick="chg('${k}','${title}',${price},-1)" class="px-2.5 py-1">−</button><span class="px-2.5 py-1 bg-black text-amber-400">${q}</span><button onclick="chg('${k}','${title}',${price},1)" class="px-2.5 py-1">+</button></div>`;
+      upd();
+    }
+    function clr() { for (const k in cart) { const i = cart[k]; chg(k, i.title, i.price, -i.qty); } }
+    function upd() {
+      let q = 0, tot = 0;
+      for (const k in cart) { q += cart[k].qty; tot += cart[k].qty * cart[k].price; }
+      document.getElementById('cartBar').classList.toggle('hidden', q === 0);
+      document.getElementById('cartCount').innerText = q + (q === 1 ? ' Packet Selected' : ' Packets Selected');
+      document.getElementById('cartTotal').innerText = '₹' + tot;
+    }
+    function pay() {
+      let tot = 0, html = '', notes = [];
+      for (const k in cart) {
+        const i = cart[k], sub = i.qty * i.price;
+        tot += sub;
+        html += `<div class="flex justify-between"><span>${i.qty}x ${i.title}</span><b class="text-amber-400">₹${sub}</b></div>`;
+        notes.push(i.qty + 'x ' + i.title);
+      }
+      if (!tot) return;
+      document.getElementById('itemList').innerHTML = html;
+      document.getElementById('modalTotal').innerText = 'Total: ₹' + tot;
+      const p = `pa=sltnkhan82%40okicici&pn=Nuts%20and%20Pepper&am=${tot}.00&cu=INR&tn=${encodeURIComponent('Nuts Pepper ' + notes.join(', '))}`;
+      const upi = 'upi://pay?' + p;
+      document.getElementById('qrImg').src = 'https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=' + encodeURIComponent(upi);
+      document.getElementById('gpayBtn').href = 'tez://upi/pay?' + p;
+      document.getElementById('ppeBtn').href = 'phonepe://pay?' + p;
+      document.getElementById('upiBtn').href = upi;
+      document.getElementById('payModal').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
