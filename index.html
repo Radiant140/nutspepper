@@ -26,9 +26,10 @@
     </div>
   </header>
 
+  <!-- 3-Column Layout Container -->
   <div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-6 mt-4 items-start">
     
-    <!-- LEFT COLUMN -->
+    <!-- LEFT COLUMN: Rapido Ride & Collect -->
     <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl shadow-lg">
       <h3 class="text-amber-400 font-bold text-sm tracking-wider uppercase border-b border-neutral-800 pb-2">🛵 Rapido Ride Munchies</h3>
       <div class="space-y-3 text-xs text-neutral-300">
@@ -56,10 +57,10 @@
       </div>
     </div>
 
-    <!-- CENTER COLUMN -->
+    <!-- CENTER COLUMN: 5 Hardcoded Permanent Pack Cards with Large Images -->
     <div class="lg:col-span-6 space-y-5">
       
-      <!-- CARD 1: 55g -->
+      <!-- CARD 1: 55g Pouch -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
           <div>
@@ -106,7 +107,7 @@
         </div>
       </div>
 
-      <!-- CARD 2: 110g -->
+      <!-- CARD 2: 110g Pouch -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
           <div>
@@ -153,7 +154,7 @@
         </div>
       </div>
 
-      <!-- CARD 3: 230g -->
+      <!-- CARD 3: 230g Pouch -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
           <div>
@@ -200,7 +201,7 @@
         </div>
       </div>
 
-      <!-- CARD 4: 360g -->
+      <!-- CARD 4: 360g Pouch -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
           <div>
@@ -247,7 +248,7 @@
         </div>
       </div>
 
-      <!-- CARD 5: 650g -->
+      <!-- CARD 5: 650g Pouch -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
           <div>
@@ -296,15 +297,19 @@
 
     </div>
 
-    <!-- RIGHT COLUMN -->
+    <!-- RIGHT COLUMN: Healthy Benefits & Price Comparison -->
     <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl shadow-lg">
       <h3 class="text-amber-400 font-bold text-sm tracking-wider uppercase border-b border-neutral-800 pb-2">🌱 Pure &amp; Healthy Work Snack</h3>
+      
+      <!-- Benefits List -->
       <div class="space-y-2 text-xs text-neutral-300">
         <p class="font-semibold text-white">Why choose NUTS &amp; PEPPER?</p>
         <p>💪 <strong class="text-white">Brain Power &amp; Focus:</strong> High in healthy fats and essential nutrients, perfect for keeping you focused and beating the 4 PM office fatigue.</p>
         <p>🚫 <strong class="text-white">Clean Snacking:</strong> 100% natural ingredients. We never use palm oil, artificial food colorings, or chemical preservatives.</p>
         <p>🥛 <strong class="text-white">Pure Desi Ghee:</strong> Slow-roasted in classic pure ghee instead of unhealthy processed seed oils.</p>
       </div>
+
+      <!-- Price Comparison Table -->
       <div class="border-t border-neutral-800 pt-3 mt-1">
         <h4 class="text-amber-300 text-xs font-bold uppercase mb-2">💰 Best Market Price Check</h4>
         <div class="bg-neutral-950 p-2 rounded-xl text-[11px] space-y-1.5">
@@ -331,7 +336,7 @@
 
   </div>
 
-  <!-- Sticky Bottom Bar -->
+  <!-- Sticky Bottom Multi-Order Bar -->
   <div id="cartBar" class="hidden fixed bottom-0 inset-x-0 bg-neutral-900/95 border-t border-amber-500/40 backdrop-blur-md p-3 z-40 shadow-2xl">
     <div class="max-w-md mx-auto flex items-center justify-between gap-3">
       <div>
@@ -349,27 +354,28 @@
     </div>
   </div>
 
-  <!-- Payment Modal -->
+  <!-- Payment Modal displaying the Razorpay Business QR Code -->
   <div id="paymentModal" class="hidden fixed inset-0 bg-black/85 backdrop-blur-sm flex items-end sm:items-center justify-center p-4 z-50">
     <div class="bg-neutral-900 border border-neutral-800 rounded-3xl p-5 w-full max-w-sm text-center">
       <p class="text-xs text-neutral-400 uppercase tracking-widest">Your Order Summary</p>
       <div id="selectedItemsList" class="text-xs text-neutral-200 mt-2 space-y-1 max-h-28 overflow-y-auto bg-neutral-950 p-2.5 rounded-xl border border-neutral-800 text-left"></div>
       <p id="selectedItemPrice" class="text-2xl font-black text-amber-400 my-2"></p>
       
+      <!-- Displays your new official Razorpay Business QR image -->
       <div class="bg-white p-3 rounded-2xl inline-block my-1 shadow-lg">
-        <img src="Image_E52ABFBB-FFFA-49FA-AFB2-4D5B4F9170CD.jpeg" alt="Business Payment QR" class="w-44 h-44 mx-auto object-contain" />
+        <img src="QrCode.jpeg" alt="Business Payment QR" class="w-48 h-48 mx-auto object-contain" />
       </div>
-      <p id="enterAmtNote" class="text-xs text-amber-300 font-semibold mb-3">Tap below &amp; enter the Total Amount in GPay / PhonePe</p>
+      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or tap below to pay via GPay or PhonePe</p>
       
       <div class="space-y-2">
         <a id="gpayBtn" href="#" class="block w-full py-3 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-xl text-sm shadow-md transition active:scale-95">
-          Open Google Pay (GPay)
+          Pay with Google Pay (GPay)
         </a>
         <a id="phonepeBtn" href="#" class="block w-full py-2.5 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-xl text-xs shadow-md transition active:scale-95">
-          Open PhonePe
+          Pay with PhonePe
         </a>
         <a id="genericUpiBtn" href="#" class="block w-full py-2.5 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 font-semibold rounded-xl text-xs transition active:scale-95">
-          Open Any Other UPI App
+          Pay with Any Other UPI App
         </a>
       </div>
       <button type="button" onclick="closeModal()" class="w-full mt-3 py-2 text-neutral-400 text-xs hover:text-white">
@@ -384,8 +390,8 @@
   </footer>
 
   <script>
-    // Exact verified string from your Google Pay Business QR code (no unsigned &am= so GPay never flags it as risky)
-    const EXACT_QR_PARAMS = "pa=9663015878@okbizaxis&pn=Nuts%20%26%20Pepper&mc=5411&aid=uGICAgLCssor9fg&ver=01&mode=01&tr=BCR2DN7DSSMKRU2F";
+    // Decoded Axis Bank Razorpay Merchant Link
+    const MERCHANT_PARAMS = "pa=9663015878@okbizaxis&pn=Nuts%20%26%20Pepper&mc=5411&aid=uGICAgLCssor9fg&ver=01&mode=01&tr=BCR2DN7DSSMKRU2F";
 
     const cart = {};
 
@@ -459,12 +465,13 @@
 
       document.getElementById("selectedItemsList").innerHTML = summaryHtml;
       document.getElementById("selectedItemPrice").innerText = "Total: ₹" + totalAmount;
-      document.getElementById("enterAmtNote").innerText = `Tap below & enter ₹${totalAmount} in GPay / PhonePe`;
 
-      // Uses your exact verified QR payload so GPay & PhonePe treat the button identically to scanning your QR
-      document.getElementById("gpayBtn").href = `tez://upi/pay?${EXACT_QR_PARAMS}`;
-      document.getElementById("phonepeBtn").href = `phonepe://pay?${EXACT_QR_PARAMS}`;
-      document.getElementById("genericUpiBtn").href = `upi://pay?${EXACT_QR_PARAMS}`;
+      // App links perfectly formatted with merchant credentials and exact dynamic amount
+      const intentUrl = `upi://pay?${MERCHANT_PARAMS}&am=${totalAmount}.00`;
+
+      document.getElementById("gpayBtn").href = `tez://upi/pay?${MERCHANT_PARAMS}&am=${totalAmount}.00`;
+      document.getElementById("phonepeBtn").href = `phonepe://pay?${MERCHANT_PARAMS}&am=${totalAmount}.00`;
+      document.getElementById("genericUpiBtn").href = intentUrl;
 
       document.getElementById("paymentModal").classList.remove("hidden");
     }
