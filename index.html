@@ -5,219 +5,118 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nuts & Pepper</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
 </head>
-<body class="bg-black text-white min-h-screen p-4 pb-28 flex flex-col items-center select-none">
-  
-  <header class="text-center my-3 w-full max-w-5xl">
-    <h1 class="text-3xl font-black tracking-tight text-amber-400">NUTS & PEPPER</h1>
+<body class="bg-black text-white min-h-screen p-3 pb-28 flex flex-col items-center select-none">
+
+  <header class="text-center my-2 w-full max-w-5xl">
+    <h1 class="text-3xl font-black tracking-tight text-amber-400">NUTS &amp; PEPPER</h1>
     <p class="text-xs text-neutral-400 mt-1">Slow-Roasted in Pure Desi Ghee</p>
-    
-    <div class="mt-2.5 inline-flex items-center gap-1.5 bg-neutral-900 border border-neutral-800 text-xs font-semibold px-3.5 py-1.5 rounded-full text-amber-300 shadow-sm">
-      <span>🛵</span>
-      <span>Select your pack • Collect from captain at drop</span>
+    <div class="mt-2 inline-flex items-center gap-1.5 bg-neutral-900 border border-neutral-800 text-xs font-semibold px-3.5 py-1.5 rounded-full text-amber-300">
+      <span>🛵 Select your packs • Collect from captain at drop</span>
     </div>
   </header>
 
-  <!-- 3-Column Layout Container -->
-  <div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-6 mt-4 items-start">
-    
-    <!-- LEFT COLUMN: Rapido Ride & Collect -->
-    <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl shadow-lg">
-      <h3 class="text-amber-400 font-bold text-sm tracking-wider uppercase border-b border-neutral-800 pb-2">🛵 Rapido Ride Munchies</h3>
-      <div class="space-y-3 text-xs text-neutral-300">
+  <div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-5 mt-3 items-start">
+
+    <!-- LEFT PANEL -->
+    <div class="lg:col-span-3 space-y-3 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl">
+      <h3 class="text-amber-400 font-bold text-sm uppercase border-b border-neutral-800 pb-2">🛵 Rapido Ride Munchies</h3>
+      <div class="space-y-2.5 text-xs text-neutral-300">
         <p class="font-semibold text-white">Scan &amp; Order on the Go!</p>
-        <div class="flex gap-2.5 items-start">
-          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">1</span>
-          <p>Scan the QR code on your Rapido captain's helmet.</p>
-        </div>
-        <div class="flex gap-2.5 items-start">
-          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">2</span>
-          <p>Select your favorite flavored cashews on this screen while riding.</p>
-        </div>
-        <div class="flex gap-2.5 items-start">
-          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">3</span>
-          <p>Instantly complete your payment securely via UPI.</p>
-        </div>
-        <div class="flex gap-2.5 items-start">
-          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">4</span>
-          <p>Collect your freshly-packed, ghee-roasted healthy flavoured cashew packet from the Captain the second you arrive at your drop!</p>
-        </div>
+        <p><b class="text-amber-400">1.</b> Scan the QR code on your Rapido captain's helmet.</p>
+        <p><b class="text-amber-400">2.</b> Select your favorite flavored cashews on this screen while riding.</p>
+        <p><b class="text-amber-400">3.</b> Instantly complete your payment securely via UPI.</p>
+        <p><b class="text-amber-400">4.</b> Collect your freshly-packed, ghee-roasted healthy flavoured cashew packet from the Captain the second you arrive at your drop!</p>
       </div>
       <div class="bg-neutral-950 p-2.5 border border-neutral-800 rounded-xl text-center">
-        <span class="text-[10px] text-amber-300 font-bold block mb-1">⏰ NO EXTRA WAITING</span>
-        <span class="text-[11px] text-neutral-400">Freshly prepared, travel-safe zip pouches ready for your day.</span>
+        <span class="text-[10px] text-amber-300 font-bold block">⏰ NO EXTRA WAITING</span>
+        <span class="text-[11px] text-neutral-400">Freshly prepared, travel-safe zip pouches.</span>
       </div>
     </div>
 
-    <!-- CENTER COLUMN: 5 Hardcoded Permanent Pack Cards -->
-    <div class="lg:col-span-6 space-y-5">
-      
-      <!-- CARD 1: 55g Pouch -->
-      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
-        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
-          <div>
-            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹30</span>
-            <h2 class="font-extrabold text-base text-white mt-1">55g — Trial / Pocket Pack</h2>
-          </div>
-          <div class="text-right">
-            <span class="text-neutral-500 text-xs line-through block">MRP ₹129</span>
-            <span class="text-amber-400 font-black text-xl block">₹99</span>
-          </div>
+    <!-- CENTER: ALL 5 PACK LISTINGS -->
+    <div class="lg:col-span-6 space-y-4">
+
+      <!-- 1. 55g -->
+      <div class="border border-neutral-800 bg-neutral-900 rounded-2xl overflow-hidden">
+        <div class="p-3 flex justify-between items-center bg-neutral-950 border-b border-neutral-800">
+          <div><span class="text-[10px] bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-bold">SAVE ₹30</span><h2 class="font-extrabold text-sm mt-1">55g — Trial / Pocket Pack</h2></div>
+          <div class="text-right"><span class="text-neutral-500 text-xs line-through block">MRP ₹129</span><span class="text-amber-400 font-black text-lg">₹99</span></div>
         </div>
-        <div class="relative bg-neutral-950 flex justify-center items-center p-4 border-b border-neutral-800">
-          <div class="grid grid-cols-2 gap-4 w-full text-center">
-            <div class="flex flex-col items-center">
-              <img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
-            </div>
-            <div class="flex flex-col items-center">
-              <img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
-            </div>
-          </div>
+        <div class="grid grid-cols-2 gap-3 p-3 bg-neutral-950 text-center border-b border-neutral-800">
+          <div class="flex flex-col items-center"><img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-neutral-300 mt-1.5 font-semibold">🧂 Salted Pepper</span></div>
+          <div class="flex flex-col items-center"><img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-amber-400 mt-1.5 font-semibold">🌶️ Peri-Peri</span></div>
         </div>
-        <div class="p-3.5 bg-neutral-900 space-y-2.5">
-          <p class="text-[11px] text-neutral-400 font-medium">Choose Flavour in 55g (₹99 each):</p>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (55g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Black Pepper</p>
-            </div>
-            <div id="btn-box-pepper_55g">
-              <button onclick="changeQty('pepper_55g', 'Salted Pepper 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+        <div class="p-3 space-y-2">
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🧂 Salted Black Pepper (55g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Black Pepper</p></div>
+            <div id="box-p55"><button onclick="chg('p55','Salted Pepper 55g',99,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (55g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Tangy &amp; Spicy</p>
-            </div>
-            <div id="btn-box-periperi_55g">
-              <button onclick="changeQty('periperi_55g', 'Peri-Peri 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (55g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Fiery &amp; Tangy</p></div>
+            <div id="box-r55"><button onclick="chg('r55','Peri-Peri 55g',99,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
         </div>
       </div>
 
-      <!-- CARD 2: 110g Pouch -->
-      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
-        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
-          <div>
-            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹50</span>
-            <h2 class="font-extrabold text-base text-white mt-1">110g — Standard Munch Pack</h2>
-          </div>
-          <div class="text-right">
-            <span class="text-neutral-500 text-xs line-through block">MRP ₹249</span>
-            <span class="text-amber-400 font-black text-xl block">₹199</span>
-          </div>
+      <!-- 2. 110g -->
+      <div class="border border-neutral-800 bg-neutral-900 rounded-2xl overflow-hidden">
+        <div class="p-3 flex justify-between items-center bg-neutral-950 border-b border-neutral-800">
+          <div><span class="text-[10px] bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-bold">SAVE ₹50</span><h2 class="font-extrabold text-sm mt-1">110g — Standard Munch Pack</h2></div>
+          <div class="text-right"><span class="text-neutral-500 text-xs line-through block">MRP ₹249</span><span class="text-amber-400 font-black text-lg">₹199</span></div>
         </div>
-        <div class="relative bg-neutral-950 flex justify-center items-center p-4 border-b border-neutral-800">
-          <div class="grid grid-cols-2 gap-4 w-full text-center">
-            <div class="flex flex-col items-center">
-              <img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
-            </div>
-            <div class="flex flex-col items-center">
-              <img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
-            </div>
-          </div>
+        <div class="grid grid-cols-2 gap-3 p-3 bg-neutral-950 text-center border-b border-neutral-800">
+          <div class="flex flex-col items-center"><img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-neutral-300 mt-1.5 font-semibold">🧂 Salted Pepper</span></div>
+          <div class="flex flex-col items-center"><img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-amber-400 mt-1.5 font-semibold">🌶️ Peri-Peri</span></div>
         </div>
-        <div class="p-3.5 bg-neutral-900 space-y-2.5">
-          <p class="text-[11px] text-neutral-400 font-medium">Choose Flavour in 110g (₹199 each):</p>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (110g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Black Pepper</p>
-            </div>
-            <div id="btn-box-pepper_110g">
-              <button onclick="changeQty('pepper_110g', 'Salted Pepper 110g', 199, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+        <div class="p-3 space-y-2">
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🧂 Salted Black Pepper (110g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Black Pepper</p></div>
+            <div id="box-p110"><button onclick="chg('p110','Salted Pepper 110g',199,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (110g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Tangy &amp; Spicy</p>
-            </div>
-            <div id="btn-box-periperi_110g">
-              <button onclick="changeQty('periperi_110g', 'Peri-Peri 110g', 199, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (110g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Fiery &amp; Tangy</p></div>
+            <div id="box-r110"><button onclick="chg('r110','Peri-Peri 110g',199,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
         </div>
       </div>
 
-      <!-- CARD 3: 230g Pouch -->
-      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
-        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
-          <div>
-            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹100</span>
-            <h2 class="font-extrabold text-base text-white mt-1">230g — Medium Sharing Pack</h2>
-          </div>
-          <div class="text-right">
-            <span class="text-neutral-500 text-xs line-through block">MRP ₹499</span>
-            <span class="text-amber-400 font-black text-xl block">₹399</span>
-          </div>
+      <!-- 3. 230g -->
+      <div class="border border-neutral-800 bg-neutral-900 rounded-2xl overflow-hidden">
+        <div class="p-3 flex justify-between items-center bg-neutral-950 border-b border-neutral-800">
+          <div><span class="text-[10px] bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-bold">SAVE ₹100</span><h2 class="font-extrabold text-sm mt-1">230g — Medium Sharing Pack</h2></div>
+          <div class="text-right"><span class="text-neutral-500 text-xs line-through block">MRP ₹499</span><span class="text-amber-400 font-black text-lg">₹399</span></div>
         </div>
-        <div class="relative bg-neutral-950 flex justify-center items-center p-4 border-b border-neutral-800">
-          <div class="grid grid-cols-2 gap-4 w-full text-center">
-            <div class="flex flex-col items-center">
-              <img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
-            </div>
-            <div class="flex flex-col items-center">
-              <img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
-            </div>
-          </div>
+        <div class="grid grid-cols-2 gap-3 p-3 bg-neutral-950 text-center border-b border-neutral-800">
+          <div class="flex flex-col items-center"><img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-neutral-300 mt-1.5 font-semibold">🧂 Salted Pepper</span></div>
+          <div class="flex flex-col items-center"><img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-amber-400 mt-1.5 font-semibold">🌶️ Peri-Peri</span></div>
         </div>
-        <div class="p-3.5 bg-neutral-900 space-y-2.5">
-          <p class="text-[11px] text-neutral-400 font-medium">Choose Flavour in 230g (₹399 each):</p>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (230g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Black Pepper</p>
-            </div>
-            <div id="btn-box-pepper_230g">
-              <button onclick="changeQty('pepper_230g', 'Salted Pepper 230g', 399, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+        <div class="p-3 space-y-2">
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🧂 Salted Black Pepper (230g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Black Pepper</p></div>
+            <div id="box-p230"><button onclick="chg('p230','Salted Pepper 230g',399,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
-          
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
-            <div>
-              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (230g)</p>
-              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Tangy &amp; Spicy</p>
-            </div>
-            <div id="btn-box-periperi_230g">
-              <button onclick="changeQty('periperi_230g', 'Peri-Peri 230g', 399, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg transition">+ Add</button>
-            </div>
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (230g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Fiery &amp; Tangy</p></div>
+            <div id="box-r230"><button onclick="chg('r230','Peri-Peri 230g',399,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
           </div>
         </div>
       </div>
 
-      <!-- CARD 4: 360g Pouch -->
-      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
-        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-950">
-          <div>
-            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹200</span>
-            <h2 class="font-extrabold text-base text-white mt-1">360g — Large Family Pack</h2>
-          </div>
-          <div class="text-right">
-            <span class="text-neutral-500 text-xs line-through block">MRP ₹799</span>
-            <span class="text-amber-400 font-black text-xl block">₹599</span>
-          </div>
+      <!-- 4. 360g -->
+      <div class="border border-neutral-800 bg-neutral-900 rounded-2xl overflow-hidden">
+        <div class="p-3 flex justify-between items-center bg-neutral-950 border-b border-neutral-800">
+          <div><span class="text-[10px] bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-full font-bold">SAVE ₹200</span><h2 class="font-extrabold text-sm mt-1">360g — Large Family Pack</h2></div>
+          <div class="text-right"><span class="text-neutral-500 text-xs line-through block">MRP ₹799</span><span class="text-amber-400 font-black text-lg">₹599</span></div>
         </div>
-        <div class="relative bg-neutral-950 flex justify-center items-center p-4 border-b border-neutral-800">
-          <div class="grid grid-cols-2 gap-4 w-full text-center">
-            <div class="flex flex-col items-center">
-              <img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
-              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
- 
+        <div class="grid grid-cols-2 gap-3 p-3 bg-neutral-950 text-center border-b border-neutral-800">
+          <div class="flex flex-col items-center"><img src="A2E2602E-B5F7-46E6-8B4D-6CCD30302107.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-neutral-300 mt-1.5 font-semibold">🧂 Salted Pepper</span></div>
+          <div class="flex flex-col items-center"><img src="6B29C849-94E7-4B6C-99D9-1796D8241BAD.png" class="h-44 object-contain rounded-xl"><span class="text-xs text-amber-400 mt-1.5 font-semibold">🌶️ Peri-Peri</span></div>
+        </div>
+        <div class="p-3 space-y-2">
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🧂 Salted Black Pepper (360g)</p><p class="text-[10px] text-neutral-400">Desi Ghee • Black Pepper</p></div>
+            <div id="box-p360"><button onclick="chg('p360','Salted Pepper 360g',599,1)" class="bg-amber-500 text-black font-bold text-xs px-3.5 py-1.5 rounded-lg">+ Add</button></div>
+          </div>
+          <div class="flex justify-between items-center bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2">
+            <div><p class="text-xs font-bold">🌶️ Peri-Peri Spicy (360g)</p><p class="text-[10px] t
