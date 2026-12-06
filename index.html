@@ -376,18 +376,14 @@
       <div class="bg-white p-3 rounded-2xl inline-block my-1 shadow-lg">
         <img src="qr.png" alt="Business Payment QR" class="w-44 h-44 mx-auto object-contain" />
       </div>
-      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or tap below to pay via GPay, PhonePe, or Paytm</p>
+      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or Copy the UPI ID to pay</p>
       
       <div class="space-y-2">
-        <a id="gpayBtn" href="#" class="block w-full py-3 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-xl text-sm shadow-md transition active:scale-95">
-          Pay with Google Pay (GPay)
-        </a>
-        <a id="phonepeBtn" href="#" class="block w-full py-2.5 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-xl text-xs shadow-md transition active:scale-95">
-          Pay with PhonePe
-        </a>
-        <a id="genericUpiBtn" href="#" class="block w-full py-2.5 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 font-semibold rounded-xl text-xs transition active:scale-95">
-          Pay with Any Other UPI App
-        </a>
+        <!-- FAIL-PROOF COPY BUTTON FOR MOBILE USERS -->
+        <button id="copyUpiBtn" onclick="copyUpiId()" class="block w-full py-3 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-xl text-sm shadow-md transition active:scale-95">
+          📋 Copy UPI ID: sltnkhan82@okicici
+        </button>
+        <p class="text-[10px] text-neutral-500">Tap to copy UPI ID, then paste it in GPay/PhonePe to pay!</p>
       </div>
       <button type="button" onclick="closeModal()" class="w-full mt-3 py-2 text-neutral-400 text-xs hover:text-white">
         👈 Add / Change Packets
@@ -480,26 +476,33 @@
       document.getElementById("selectedItemsList").innerHTML = summaryHtml;
       document.getElementById("selectedItemPrice").innerText = "Total: ₹" + totalAmount;
 
-      const orderNote = "Nuts Pepper: " + noteParts.join(", ");
-      const upiParams = "pa=" + encodeURIComponent(UPI_ID) +
-                        "&pn=" + encodeURIComponent(PAYEE_NAME) +
-                        "&am=" + totalAmount + ".00" +
-                        "&cu=INR" +
-                        "&tn=" + encodeURIComponent(orderNote.substring(0, 80));
-
-      const genericUpi = "upi://pay?" + upiParams;
-      const gpayUrl = "tez://upi/pay?" + upiParams;
-      const phonepeUrl = "phonepe://pay?" + upiParams;
-
-      document.getElementById("gpayBtn").href = gpayUrl;
-      document.getElementById("phonepeBtn").href = phonepeUrl;
-      document.getElementById("genericUpiBtn").href = genericUpi;
-
       document.getElementById("paymentModal").classList.remove("hidden");
     }
 
     function closeModal() {
       document.getElementById("paymentModal").classList.add("hidden");
+    }
+
+    // Fail-proof copy clipboard function for mobile users
+    function copyUpiId() {
+      // Fallback copy method
+      const el = document.createElement('textarea');
+      el.value = UPI_ID;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+
+      const btn = document.getElementById("copyUpiBtn");
+      btn.innerText = "✅ UPI ID Copied!";
+      btn.classList.remove("bg-amber-500");
+      btn.classList.add("bg-green-500", "text-white");
+      
+      setTimeout(() => {
+        btn.innerText = "📋 Copy UPI ID: " + UPI_ID;
+        btn.classList.remove("bg-green-500", "text-white");
+        btn.classList.add("bg-amber-500", "text-black");
+      }, 3000);
     }
   </script>
 </body>
