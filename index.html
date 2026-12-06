@@ -17,47 +17,47 @@
     <p class="text-xs text-neutral-400 mt-1">Slow-Roasted in Pure Desi Ghee</p>
     
     <div class="mt-2 text-xs text-neutral-300">
-      📞 WhatsApp Helpline: <a href="https://wa.me/917676125219" class="text-amber-400 hover:underline font-bold">+91 7676125219</a>
+      📞 For Orders &amp; Inquiry: <a href="https://wa.me/917676125219" class="text-amber-400 hover:underline font-bold">+91 7676125219</a>
     </div>
     
     <div class="mt-2.5 inline-flex items-center gap-1.5 bg-neutral-900 border border-neutral-800 text-xs font-semibold px-3.5 py-1.5 rounded-full text-amber-300 shadow-sm">
       <span>🛵</span>
-      <span>Select your packs • Collect from captain at drop</span>
+      <span>Select packs • Scan Payment QR on Left of Helmet</span>
     </div>
   </header>
 
   <!-- 3-Column Layout Container -->
   <div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-6 mt-4 items-start">
     
-    <!-- LEFT COLUMN: Rapido Instructions -->
+    <!-- LEFT COLUMN: Rapido Ride Instructions -->
     <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl shadow-lg">
       <h3 class="text-amber-400 font-bold text-sm tracking-wider uppercase border-b border-neutral-800 pb-2">🛵 Rapido Ride Munchies</h3>
       <div class="space-y-3 text-xs text-neutral-300">
         <p class="font-semibold text-white">Scan &amp; Order on the Go!</p>
         <div class="flex gap-2.5 items-start">
           <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">1</span>
-          <p>Scan the QR code on your Rapido captain's helmet.</p>
-        </div>
-        <div class="flex gap-2.5 items-start">
-          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">2</span>
           <p>Select your favorite flavored cashews on this screen while riding.</p>
         </div>
         <div class="flex gap-2.5 items-start">
+          <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">2</span>
+          <p>Tap <strong>"Pay via Helmet QR"</strong> below to see your exact total.</p>
+        </div>
+        <div class="flex gap-2.5 items-start">
           <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">3</span>
-          <p>Tapping order pre-fills your cart details directly into WhatsApp.</p>
+          <p>Open GPay/PhonePe and scan the <strong>Payment QR on the LEFT side of the Captain's helmet</strong>.</p>
         </div>
         <div class="flex gap-2.5 items-start">
           <span class="bg-amber-500 text-black font-bold h-5 w-5 flex items-center justify-center rounded-full shrink-0 text-[10px]">4</span>
-          <p>Pay instantly on WhatsApp and collect your fresh roasted pouch from your Captain at your drop!</p>
+          <p>Collect your freshly-packed, ghee-roasted cashew packet from the Captain at your drop!</p>
         </div>
       </div>
       <div class="bg-neutral-950 p-2.5 border border-neutral-800 rounded-xl text-center">
-        <span class="text-[10px] text-amber-300 font-bold block mb-1">⏰ NO EXTRA WAITING</span>
-        <span class="text-[11px] text-neutral-400">Freshly prepared, travel-safe zip pouches ready for your day.</span>
+        <span class="text-[10px] text-amber-300 font-bold block mb-1">👈 PAYMENT QR ON LEFT OF HELMET</span>
+        <span class="text-[11px] text-neutral-400">Scan with GPay / PhonePe camera &amp; collect at drop.</span>
       </div>
     </div>
 
-    <!-- CENTER COLUMN: Pack Cards -->
+    <!-- CENTER COLUMN: 5 Pack Cards -->
     <div class="lg:col-span-6 space-y-5">
       
       <!-- CARD 1: 55g Pouch -->
@@ -297,7 +297,7 @@
 
     </div>
 
-    <!-- RIGHT COLUMN: Healthy Benefits -->
+    <!-- RIGHT COLUMN: Healthy Benefits & Price Check -->
     <div class="lg:col-span-3 space-y-4 border border-neutral-800 bg-neutral-900/50 p-4 rounded-2xl shadow-lg">
       <h3 class="text-amber-400 font-bold text-sm tracking-wider uppercase border-b border-neutral-800 pb-2">🌱 Pure &amp; Healthy Work Snack</h3>
       <div class="space-y-2 text-xs text-neutral-300">
@@ -332,7 +332,7 @@
 
   </div>
 
-  <!-- Sticky Bottom Multi-Order Bar -->
+  <!-- Sticky Bottom Bar -->
   <div id="cartBar" class="hidden fixed bottom-0 inset-x-0 bg-neutral-900/95 border-t border-amber-500/40 backdrop-blur-md p-3 z-40 shadow-2xl">
     <div class="max-w-md mx-auto flex items-center justify-between gap-3">
       <div>
@@ -343,10 +343,43 @@
         <button type="button" onclick="clearCart()" class="px-2.5 py-2 rounded-xl bg-neutral-800 text-neutral-400 hover:text-white text-xs">
           Clear
         </button>
-        <button type="button" onclick="sendWhatsAppOrder()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold text-xs shadow-md transition">
-          Confirm Order on WhatsApp 👉
+        <button type="button" onclick="openHelmetPayModal()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold text-xs shadow-md transition">
+          Pay via Helmet QR 👉
         </button>
       </div>
+    </div>
+  </div>
+
+  <!-- Helmet QR Scanner Instruction & GPay Launcher Modal -->
+  <div id="helmetPayModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-end sm:items-center justify-center p-4 z-50">
+    <div class="bg-neutral-900 border-2 border-amber-500 rounded-3xl p-5 w-full max-w-sm text-center shadow-2xl">
+      
+      <!-- Clear Alert Banner pointing to Left of Helmet -->
+      <div class="bg-amber-500 text-black font-black text-xs px-3 py-2 rounded-xl uppercase tracking-wide shadow mb-3">
+        👈 Payment QR is on LEFT side of Helmet
+      </div>
+
+      <p class="text-xs text-neutral-400 uppercase tracking-widest">Your Selected Order</p>
+      <div id="selectedItemsList" class="text-xs text-neutral-200 mt-2 space-y-1 max-h-28 overflow-y-auto bg-neutral-950 p-3 rounded-xl border border-neutral-800 text-left"></div>
+      
+      <p id="selectedItemPrice" class="text-3xl font-black text-amber-400 my-3"></p>
+      
+      <p id="scanInstructionText" class="text-xs text-neutral-200 font-semibold mb-4 bg-neutral-950 border border-neutral-800 p-2.5 rounded-xl">
+        Open GPay below, tap <strong class="text-amber-400">"Scan any QR code"</strong>, and scan the QR on the <strong class="text-amber-400">LEFT of the helmet</strong>!
+      </p>
+      
+      <div class="space-y-2.5">
+        <a href="tez://upi/" class="block w-full py-3.5 bg-amber-500 hover:bg-amber-400 text-black font-extrabold rounded-xl text-sm shadow-md transition active:scale-95">
+          📷 Open GPay &amp; Scan Helmet QR
+        </a>
+        <a href="phonepe://" class="block w-full py-3 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-xl text-xs shadow-md transition active:scale-95">
+          📷 Open PhonePe &amp; Scan Helmet QR
+        </a>
+      </div>
+
+      <button type="button" onclick="closeModal()" class="w-full mt-4 py-2 text-neutral-400 text-xs hover:text-white">
+        👈 Back / Change Packets
+      </button>
     </div>
   </div>
 
@@ -413,28 +446,26 @@
       }
     }
 
-    // Compiles order details dynamically into a custom prefilled WhatsApp message
-    function sendWhatsAppOrder() {
+    function openHelmetPayModal() {
       let totalAmount = 0;
-      const orderItems = [];
+      let summaryHtml = "";
 
       for (const k in cart) {
         const item = cart[k];
-        totalAmount += item.qty * item.price;
-        orderItems.push(`${item.qty}x ${item.title}`);
+        const lineTotal = item.qty * item.price;
+        totalAmount += lineTotal;
+        summaryHtml += `<div class="flex justify-between"><span>${item.qty}x ${item.title}</span><span class="font-bold text-amber-400">₹${lineTotal}</span></div>`;
       }
 
       if (totalAmount === 0) return;
 
-      const orderListText = orderItems.join(", ");
-      const phoneNumber = "917676125219";
-      
-      const rawMessage = `Hi Nuts & Pepper! 🛵 I am currently on a Rapido ride and would like to order: ${orderListText}. Total Amount: ₹${totalAmount}. Please send the payment link so I can pay and collect from the Captain at my drop!`;
-      
-      const encodedMessage = encodeURIComponent(rawMessage);
-      const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+      document.getElementById("selectedItemsList").innerHTML = summaryHtml;
+      document.getElementById("selectedItemPrice").innerText = "Pay ₹" + totalAmount;
+      document.getElementById("helmetPayModal").classList.remove("hidden");
+    }
 
-      window.open(whatsappUrl, '_blank');
+    function closeModal() {
+      document.getElementById("helmetPayModal").classList.add("hidden");
     }
   </script>
 </body>
