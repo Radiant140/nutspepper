@@ -365,25 +365,30 @@
     </div>
   </div>
 
-  <!-- Payment Modal pointing directly to qr.png -->
+  <!-- Payment Modal pointing directly to Image_E52ABFBB-FFFA-49FA-AFB2-4D5B4F9170CD.jpeg -->
   <div id="paymentModal" class="hidden fixed inset-0 bg-black/85 backdrop-blur-sm flex items-end sm:items-center justify-center p-4 z-50">
     <div class="bg-neutral-900 border border-neutral-800 rounded-3xl p-5 w-full max-w-sm text-center">
       <p class="text-xs text-neutral-400 uppercase tracking-widest">Your Order Summary</p>
       <div id="selectedItemsList" class="text-xs text-neutral-200 mt-2 space-y-1 max-h-28 overflow-y-auto bg-neutral-950 p-2.5 rounded-xl border border-neutral-800 text-left"></div>
       <p id="selectedItemPrice" class="text-2xl font-black text-amber-400 my-2"></p>
       
-      <!-- Pointing directly to your uploaded qr.png -->
+      <!-- Pointing directly to your uploaded working Business QR Image -->
       <div class="bg-white p-3 rounded-2xl inline-block my-1 shadow-lg">
-        <img src="qr.png" alt="Business Payment QR" class="w-44 h-44 mx-auto object-contain" />
+        <img src="Image_E52ABFBB-FFFA-49FA-AFB2-4D5B4F9170CD.jpeg" alt="Business Payment QR" class="w-44 h-44 mx-auto object-contain" />
       </div>
-      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or Copy the UPI ID to pay</p>
+      <p class="text-[11px] text-neutral-400 mb-3">Scan QR or tap below to pay via GPay or PhonePe</p>
       
       <div class="space-y-2">
-        <!-- FAIL-PROOF COPY BUTTON FOR MOBILE USERS -->
-        <button id="copyUpiBtn" onclick="copyUpiId()" class="block w-full py-3 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-xl text-sm shadow-md transition active:scale-95">
-          📋 Copy UPI ID: sltnkhan82@okicici
-        </button>
-        <p class="text-[10px] text-neutral-500">Tap to copy UPI ID, then paste it in GPay/PhonePe to pay!</p>
+        <!-- Direct Mobile Deep Links routed with your exact decoded Merchant ID -->
+        <a id="gpayBtn" href="#" class="block w-full py-3 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-xl text-sm shadow-md transition active:scale-95">
+          Pay with Google Pay (GPay)
+        </a>
+        <a id="phonepeBtn" href="#" class="block w-full py-2.5 bg-purple-600 hover:bg-purple-500 text-white font-bold rounded-xl text-xs shadow-md transition active:scale-95">
+          Pay with PhonePe
+        </a>
+        <a id="genericUpiBtn" href="#" class="block w-full py-2.5 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 font-semibold rounded-xl text-xs transition active:scale-95">
+          Pay with Any Other UPI App
+        </a>
       </div>
       <button type="button" onclick="closeModal()" class="w-full mt-3 py-2 text-neutral-400 text-xs hover:text-white">
         👈 Add / Change Packets
@@ -397,8 +402,10 @@
   </footer>
 
   <script>
-    const UPI_ID = "sltnkhan82@okicici";
-    const PAYEE_NAME = "Nuts and Pepper";
+    // Your exact working Merchant credentials decoded from your QR image
+    const UPI_ID = "9663015878@okbizaxis";
+    const PAYEE_NAME = "Nuts & Pepper";
+    const MERCHANT_CODE = "5411";
 
     // Cart dictionary
     const cart = {};
@@ -468,7 +475,7 @@
         const lineTotal = item.qty * item.price;
         totalAmount += lineTotal;
         summaryHtml += `<div class="flex justify-between"><span>${item.qty}x ${item.title}</span><span class="font-bold text-amber-400">₹${lineTotal}</span></div>`;
-        noteParts.push(item.qty + "x " + item.title);
+        noteParts.push(item.qty + "x" + item.title);
       }
 
       if (totalAmount === 0) return;
@@ -476,33 +483,20 @@
       document.getElementById("selectedItemsList").innerHTML = summaryHtml;
       document.getElementById("selectedItemPrice").innerText = "Total: ₹" + totalAmount;
 
+      // Direct Merchant Deep Link Generator
+      const orderNote = "Nuts Pepper: " + noteParts.join(", ");
+      const upiParams = `pa=${UPI_ID}&pn=${encodeURIComponent(PAYEE_NAME)}&am=${totalAmount}.00&cu=INR&mc=${MERCHANT_CODE}&tn=${encodeURIComponent(orderNote.substring(0, 80))}`;
+
+      // Set precise direct app links
+      document.getElementById("gpayBtn").href = `tez://upi/pay?${upiParams}`;
+      document.getElementById("phonepeBtn").href = `phonepe://pay?${upiParams}`;
+      document.getElementById("genericUpiBtn").href = `upi://pay?${upiParams}`;
+
       document.getElementById("paymentModal").classList.remove("hidden");
     }
 
     function closeModal() {
       document.getElementById("paymentModal").classList.add("hidden");
-    }
-
-    // Fail-proof copy clipboard function for mobile users
-    function copyUpiId() {
-      // Fallback copy method
-      const el = document.createElement('textarea');
-      el.value = UPI_ID;
-      document.body.appendChild(el);
-      el.select();
-      document.execCommand('copy');
-      document.body.removeChild(el);
-
-      const btn = document.getElementById("copyUpiBtn");
-      btn.innerText = "✅ UPI ID Copied!";
-      btn.classList.remove("bg-amber-500");
-      btn.classList.add("bg-green-500", "text-white");
-      
-      setTimeout(() => {
-        btn.innerText = "📋 Copy UPI ID: " + UPI_ID;
-        btn.classList.remove("bg-green-500", "text-white");
-        btn.classList.add("bg-amber-500", "text-black");
-      }, 3000);
     }
   </script>
 </body>
